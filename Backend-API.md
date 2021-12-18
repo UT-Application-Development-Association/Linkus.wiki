@@ -2,11 +2,31 @@
 
 **method:**
 
+Post
+
 **URL:**
 
-**request para:**
+/signUp
 
-**return para:**
+**request body:**
+
+name: string
+
+password: string
+
+**return body:**
+
+success
+
+code: 200
+
+data: user
+
+fail
+
+code: 400
+
+invalid password/username
 
 
 ***
@@ -16,8 +36,28 @@
 
 **method:**
 
+POST
+
 **URL:**
 
-**request para:**
+/signIn
 
-**return para:**
+**request body:**
+
+name: string
+
+password: string
+
+**return body:**
+
+success
+
+code: 200
+
+data: user
+
+fail
+
+code: 400
+
+invalid password/username
